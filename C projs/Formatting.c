@@ -1,5 +1,6 @@
-/* Josh Minervini 08/27/2025
-   Professor Pfeil
+/* Josh Minervini 
+08/27/2025
+Professor Pfeil
 */
 
 #include <stdio.h>

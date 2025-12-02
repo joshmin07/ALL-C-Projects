@@ -1,6 +1,7 @@
     /*
     
-    Josh Minervini Sum of Coins
+    Josh Minervini 
+    Sum of Coins
     Professor Pheil
     
     */
